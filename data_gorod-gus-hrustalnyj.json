@@ -1,0 +1,21 @@
+[ {
+  "address" : "улица Кирова, 2, Гусь-Хрустальный",
+  "directions" : [ "Автошкола" ],
+  "lat" : "55.616203",
+  "link" : "https://zoon.ru/vladimir/trainings/vladimirskaya_avtomobilnaya_shkola_dosaaf_rossii/",
+  "lon" : "40.660499",
+  "rating" : "2,0",
+  "reviews" : "1 оценка",
+  "title" : "Владимирская автомобильная школа ДОСААФ России",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Интернациональная улица, 53, Гусь-Хрустальный",
+  "directions" : [ ],
+  "lat" : "55",
+  "link" : "https://zoon.ru/vladimir/trainings/detskij_folklornyj_teatr_pesni_i_tantsa_suvenir/",
+  "lon" : "40",
+  "rating" : "2,0",
+  "reviews" : "1 оценка",
+  "title" : "Сувенир",
+  "workTime" : "Закрыто до завтра"
+} ]

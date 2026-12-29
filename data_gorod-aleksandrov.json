@@ -1,0 +1,161 @@
+[ {
+  "address" : "улица Ческа-Липа, 16, Александров",
+  "directions" : [ "Школа танцев" ],
+  "lat" : "56.383358",
+  "link" : "https://zoon.ru/vladimir/trainings/el_fit_v_aleksandrove/",
+  "lon" : "38.713138",
+  "rating" : "5,0",
+  "reviews" : "1 оценка",
+  "title" : "El Fit",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Свердлова, 34, Александров",
+  "directions" : [ "Классы иностранных языков" ],
+  "lat" : "56.396599",
+  "link" : "https://zoon.ru/vladimir/trainings/tsentr_inostrannyh_yazykov_yes/",
+  "lon" : "38.718422",
+  "rating" : "5,0",
+  "reviews" : "1 оценка",
+  "title" : "Yes",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Первомайская улица, 3, Александров",
+  "directions" : [ ],
+  "lat" : "56.399166",
+  "link" : "https://zoon.ru/vladimir/trainings/studiya_obucheniya_igre_na_barabanah_dramsbass/",
+  "lon" : "38.716657",
+  "rating" : "5,0",
+  "reviews" : "1 оценка",
+  "title" : "Драмс&басс",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Свердлова, 6, 2 этаж, Александров",
+  "directions" : [ ],
+  "lat" : "56.396438",
+  "link" : "https://zoon.ru/vladimir/trainings/ravnovesie/",
+  "lon" : "38.714643",
+  "rating" : "5,0",
+  "reviews" : "1 оценка",
+  "title" : "Равновесие",
+  "workTime" : "Закрыто до пятницы"
+}, {
+  "address" : "улица Свердлова, 3, 2 этаж, Александров",
+  "directions" : [ ],
+  "lat" : "56.395959",
+  "link" : "https://zoon.ru/vladimir/trainings/studiya_tvorchestva_i_muzyki_art_fabrika/",
+  "lon" : "38.713542",
+  "rating" : "5,0",
+  "reviews" : "1 оценка",
+  "title" : "Арт фабрика",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Маяковского, 5, Александров",
+  "directions" : [ ],
+  "lat" : "56.389912",
+  "link" : "https://zoon.ru/vladimir/trainings/detskij_olimpijskij_klub_karate_svoboda/",
+  "lon" : "38.695903",
+  "rating" : "5,0",
+  "reviews" : "1 оценка",
+  "title" : "Свобода",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Красной Молодёжи, 7, Александров",
+  "directions" : [ ],
+  "lat" : "56.398742",
+  "link" : "https://zoon.ru/vladimir/trainings/komitet_po_fizicheskoj_kulture_i_sportu_v_aleksandrove/",
+  "lon" : "38.730185",
+  "rating" : "4,0",
+  "reviews" : "1 оценка",
+  "title" : "Комитет по физической культуре и спорту",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Революции, 59, Александров",
+  "directions" : [ ],
+  "lat" : "56.401101",
+  "link" : "https://zoon.ru/vladimir/trainings/alfa_sport/",
+  "lon" : "38.726928",
+  "rating" : "4,0",
+  "reviews" : "1 оценка",
+  "title" : "Альфа Спорт",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Первомайская улица, 46, Александров",
+  "directions" : [ "Секция боевых искусств", "Школа борьбы", "Школа самбо" ],
+  "lat" : "56.398577",
+  "link" : "https://zoon.ru/vladimir/trainings/anakonda/",
+  "lon" : "38.720687",
+  "rating" : "4,0",
+  "reviews" : "1 оценка",
+  "title" : "Анаконда",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Сосновский переулок, 21/1, цокольный этаж, Александров",
+  "directions" : [ "Секция боевых искусств", "Школа борьбы" ],
+  "lat" : "56.386376",
+  "link" : "https://zoon.ru/vladimir/trainings/klub_alfa_sport/",
+  "lon" : "38.711593",
+  "rating" : "4,0",
+  "reviews" : "1 оценка",
+  "title" : "Альфа Спорт",
+  "workTime" : "Закрыто до вторника"
+}, {
+  "address" : "Институтская улица, 1, 5 кабинет, Александров",
+  "directions" : [ "Классы иностранных языков" ],
+  "lat" : "56.394608",
+  "link" : "https://zoon.ru/vladimir/trainings/soul_english/",
+  "lon" : "38.713385",
+  "rating" : "4,0",
+  "reviews" : "1 оценка",
+  "title" : "Soul English",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Перфильева, 3а, Александров",
+  "directions" : [ ],
+  "lat" : "56.394055",
+  "link" : "https://zoon.ru/vladimir/trainings/detskij_olimpijskij_klub_karate_svoboda_v_aleksandrove/",
+  "lon" : "38.705105",
+  "rating" : "4,0",
+  "reviews" : "1 оценка",
+  "title" : "Свобода",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Перфильева, 3а, Александров",
+  "directions" : [ ],
+  "lat" : "56.394055",
+  "link" : "https://zoon.ru/vladimir/trainings/sk_pobeda/",
+  "lon" : "38.705105",
+  "rating" : "4,0",
+  "reviews" : "1 оценка",
+  "title" : "СК Победа",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Первомайская улица, 89, Александров",
+  "directions" : [ ],
+  "lat" : "56.399513",
+  "link" : "https://zoon.ru/vladimir/trainings/aleksandrovskaya_rajonnaya_detskaya_shkola_iskusstv_im_vv_zubova/",
+  "lon" : "38.724091",
+  "rating" : "3,0",
+  "reviews" : "1 оценка",
+  "title" : "Александровская районная детская школа искусств им. В.В. Зубова",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Военная улица, 8, 1 этаж, Александров",
+  "directions" : [ "Курсы прикладного искусства", "Курсы рукоделия" ],
+  "lat" : "56.394989",
+  "link" : "https://zoon.ru/vladimir/trainings/hudozhestvennaya_masterskaya/",
+  "lon" : "38.723559",
+  "rating" : "2,0",
+  "reviews" : "1 оценка",
+  "title" : "Художественная мастерская",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Гагарина, 2, 48 помещение; 1 этаж, Александров",
+  "directions" : [ "Автошкола" ],
+  "lat" : "56.382204",
+  "link" : "https://zoon.ru/vladimir/trainings/uchebnyj_tsentr_ars_dizel/",
+  "lon" : "38.704808",
+  "rating" : "2,0",
+  "reviews" : "1 оценка",
+  "title" : "АРС Дизель",
+  "workTime" : "Закрыто до завтра"
+} ]

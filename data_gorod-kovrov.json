@@ -1,0 +1,301 @@
+[ {
+  "address" : "улица Ватутина, 88, 12 аудитория; 1 этаж, Ковров",
+  "directions" : [ "Курсы программирования", "Курсы фотошоп", "Курсы английского языка" ],
+  "lat" : "56.336252",
+  "link" : "https://zoon.ru/vladimir/trainings/kibershkola_buduschego_dlya_novogo_it-pokoleniya_kiberone_v_kovrove/",
+  "lon" : "41.32073",
+  "rating" : "4,5",
+  "reviews" : "2 оценки",
+  "title" : "Kiberone",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Шмидта, 14, 31 офис; 3 этаж, Ковров",
+  "directions" : [ "Курсы французского языка", "Курсы английского языка" ],
+  "lat" : "56.362541",
+  "link" : "https://zoon.ru/vladimir/trainings/detskaya_studiya_anglijskogo_yazyka_hello/",
+  "lon" : "41.301439",
+  "rating" : "3,3",
+  "reviews" : "6 оценок",
+  "title" : "Hello",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица 9 Мая, 9, Ковров",
+  "directions" : [ "Курсы прикладного искусства", "Курсы рукоделия" ],
+  "lat" : "56.327357",
+  "link" : "https://zoon.ru/vladimir/trainings/territoriya_tvorchestva_kot_uchyonyj/",
+  "lon" : "41.321643",
+  "rating" : "5,0",
+  "reviews" : "1 оценка",
+  "title" : "Кот Учёный",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Советская улица, 4а, 2 этаж, Ковров",
+  "directions" : [ "Школа легкой атлетики", "Автошкола", "Обучение водителей категории C" ],
+  "lat" : "56.380637",
+  "link" : "https://zoon.ru/vladimir/trainings/dosaaf_rossii_kovrovskaya_avtomobilnaya_shkola/",
+  "lon" : "41.307925",
+  "rating" : "5,0",
+  "reviews" : "1 отзыв",
+  "title" : "Ковровская автомобильная школа",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Абельмана, 1, 1 этаж, Ковров",
+  "directions" : [ "Школа танцев" ],
+  "lat" : "56.370573",
+  "link" : "https://zoon.ru/vladimir/trainings/studiya_tantsev_manhattan/",
+  "lon" : "41.3046",
+  "rating" : "3,2",
+  "reviews" : "6 оценок",
+  "title" : "Manhattan",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Еловая улица, 3, Ковров",
+  "directions" : [ "Спортивная школа" ],
+  "lat" : "56.328466",
+  "link" : "https://zoon.ru/vladimir/trainings/ssh_po_konnomu_sportu/",
+  "lon" : "41.290638",
+  "rating" : "3,5",
+  "reviews" : "4 оценки",
+  "title" : "СШ по конному спорту",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Набережная, 13, 1 этаж, Ковров",
+  "directions" : [ "Спортивная школа" ],
+  "lat" : "56.389124",
+  "link" : "https://zoon.ru/vladimir/trainings/sportivnaya_shkola/",
+  "lon" : "41.309883",
+  "rating" : "4,0",
+  "reviews" : "1 оценка",
+  "title" : "Спортивная школа",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Комсомольская улица, 116Б ст1, Ковров",
+  "directions" : [ "Школа танцев" ],
+  "lat" : "56.329892",
+  "link" : "https://zoon.ru/vladimir/trainings/shkola_tantsev_arsenal/",
+  "lon" : "41.282195",
+  "rating" : "2,7",
+  "reviews" : "26 оценок",
+  "title" : "Арсенал",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Либерецкая улица, 5а, 303 офис; 3 этаж, Ковров",
+  "directions" : [ "Подготовка к ОГЭ", "Подготовка к ЕГЭ", "Подготовка к экзаменам" ],
+  "lat" : "56.362959",
+  "link" : "https://zoon.ru/vladimir/trainings/tsentr_podgotovki_k_ege_v_kovrove-2363/",
+  "lon" : "41.320068",
+  "rating" : "3,3",
+  "reviews" : "4 оценки",
+  "title" : "Центр подготовки к ЕГЭ в Коврове",
+  "workTime" : null
+}, {
+  "address" : "Абельмана, 18, 3 этаж; домофон 6, Ковров",
+  "directions" : [ "Курсы робототехники", "Обучение основам работы с компьютером" ],
+  "lat" : "56.372851",
+  "link" : "https://zoon.ru/vladimir/trainings/kompyuternaya_akademiya_top/",
+  "lon" : "41.30466",
+  "rating" : "5,0",
+  "reviews" : "2 оценки",
+  "title" : "ТОP",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Строителей, 11, 2 этаж, Ковров",
+  "directions" : [ "Секция боевых искусств", "Школа дзюдо", "Школа борьбы" ],
+  "lat" : "56.33703",
+  "link" : "https://zoon.ru/vladimir/trainings/sportivnyj_klub_legion/",
+  "lon" : "41.298779",
+  "rating" : "2,7",
+  "reviews" : "7 оценок",
+  "title" : "Легион",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Советская улица, 4А, Ковров",
+  "directions" : [ "Автошкола", "Обучение водителей категории D", "Обучение водителей категории C" ],
+  "lat" : "56.380737",
+  "link" : "https://zoon.ru/vladimir/trainings/avtoshkola_dosaaf_v_kovrove/",
+  "lon" : "41.308202",
+  "rating" : "3,0",
+  "reviews" : "1 оценка",
+  "title" : "ДОСААФ",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Лепсе, 3, 2 этаж, Ковров",
+  "directions" : [ "Курсы программирования", "Курсы фотошоп", "Обучение основам работы с компьютером" ],
+  "lat" : "56.361447",
+  "link" : "https://zoon.ru/vladimir/trainings/kibershkola_buduschego_dlya_novogo_it-pokoleniya_kiberone_na_ulitse_lepse_v_kovrove/",
+  "lon" : "41.312502",
+  "rating" : "3,0",
+  "reviews" : "2 оценки",
+  "title" : "Kiberone",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Федорова, 5, Ковров",
+  "directions" : [ ],
+  "lat" : "56.381067",
+  "link" : "https://zoon.ru/vladimir/trainings/kovrovskaya_shkola_iskusstv_im_mv_iordanskogo/",
+  "lon" : "41.308584",
+  "rating" : "4,5",
+  "reviews" : "2 оценки",
+  "title" : "Ковровская школа искусств им. М.В. Иорданского",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Лепсе, 3, 2-3 кабинет; 2 этаж, Ковров",
+  "directions" : [ "Курсы английского языка", "Классы иностранных языков" ],
+  "lat" : "56.361447",
+  "link" : "https://zoon.ru/vladimir/trainings/sagova_school/",
+  "lon" : "41.312502",
+  "rating" : "2,6",
+  "reviews" : "5 оценок",
+  "title" : "Sagova school",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Шмидта, 14А, офис 56, Ковров",
+  "directions" : [ "Автошкола", "Обучение водителей категории В", "Обучение водителей категории A" ],
+  "lat" : "56.36309",
+  "link" : "https://zoon.ru/vladimir/trainings/avtoshkola_bumer/",
+  "lon" : "41.304815",
+  "rating" : "4,0",
+  "reviews" : "2 оценки",
+  "title" : "Бумер",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Муромская улица, 3, 2 этаж, Ковров",
+  "directions" : [ "Секция боевых искусств", "Школа дзюдо" ],
+  "lat" : "56.36755",
+  "link" : "https://zoon.ru/vladimir/trainings/sportivnyj_kompleks_temp/",
+  "lon" : "41.335123",
+  "rating" : "4,0",
+  "reviews" : "2 оценки",
+  "title" : "Темп",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Малеева, 5, цокольный этаж; левое крыло, Ковров",
+  "directions" : [ "Школа танцев" ],
+  "lat" : "56.366648",
+  "link" : "https://zoon.ru/vladimir/trainings/studiya_tantsa_i_sporta_feniks/",
+  "lon" : "41.307512",
+  "rating" : "2,5",
+  "reviews" : "4 оценки",
+  "title" : "Феникс",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Еловая улица, 29/1, Ковров",
+  "directions" : [ ],
+  "lat" : "56.33534",
+  "link" : "https://zoon.ru/vladimir/trainings/futbolnaya_shkola_spartak_yunior_v_kovrove/",
+  "lon" : "41.330674",
+  "rating" : "2,1",
+  "reviews" : "7 оценок",
+  "title" : "Спартак юниор",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "проспект Ленина, 49/1, 1 этаж; центр Лабиринт; направо, Ковров",
+  "directions" : [ "Курсы английского языка", "Классы иностранных языков" ],
+  "lat" : "56.35437",
+  "link" : "https://zoon.ru/vladimir/trainings/studiya_anglijskogo_yazyka_everest/",
+  "lon" : "41.310403",
+  "rating" : "3,5",
+  "reviews" : "2 оценки",
+  "title" : "Эверест",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Комсомольская, 116Б стр1, Ковров",
+  "directions" : [ "Курсы программирования", "Курсы английского языка", "Обучение основам работы с компьютером" ],
+  "lat" : "56.329941",
+  "link" : "https://zoon.ru/vladimir/trainings/kibershkola_buduschego_dlya_novogo_it-pokoleniya_kiberone-bbab/",
+  "lon" : "41.278718",
+  "rating" : "3,5",
+  "reviews" : "2 оценки",
+  "title" : "Kiberone",
+  "workTime" : "Закрыто до субботы"
+}, {
+  "address" : "улица Лопатина, 7, 312 офис; 3 этаж, Ковров",
+  "directions" : [ "Классы иностранных языков" ],
+  "lat" : "56.363941",
+  "link" : "https://zoon.ru/vladimir/trainings/lingvisticheskaya_shkola_grinvich/",
+  "lon" : "41.305232",
+  "rating" : "3,5",
+  "reviews" : "2 оценки",
+  "title" : "Гринвич",
+  "workTime" : null
+}, {
+  "address" : "Молодогвардейская улица, 8, цокольный этаж, Ковров",
+  "directions" : [ "Автошкола" ],
+  "lat" : "56.348525",
+  "link" : "https://zoon.ru/vladimir/trainings/avtoshkola_avtolider_na_molodogvardejskoj_ulitse_v_kovrove/",
+  "lon" : "41.287895",
+  "rating" : "2,0",
+  "reviews" : "7 оценок",
+  "title" : "Автолидер",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Абельмана, 75, 1 этаж, Ковров",
+  "directions" : [ "Школа танцев", "Школа танцев для детей" ],
+  "lat" : "56.381438",
+  "link" : "https://zoon.ru/vladimir/trainings/shkola_tantsev_nastasya/",
+  "lon" : "41.310839",
+  "rating" : "2,3",
+  "reviews" : "4 оценки",
+  "title" : "Настасья",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Комсомольская улица, 34, Ковров",
+  "directions" : [ ],
+  "lat" : "56",
+  "link" : "https://zoon.ru/vladimir/trainings/akademiya_krasoty_ekol_v_kovrove/",
+  "lon" : "41",
+  "rating" : "4,0",
+  "reviews" : "1 оценка",
+  "title" : "Эколь",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Либерецкая улица, 5а, 313 кабинет; 3 этаж, Ковров",
+  "directions" : [ ],
+  "lat" : "56.362959",
+  "link" : "https://zoon.ru/vladimir/trainings/tsentr_repetitorstva_uspeh/",
+  "lon" : "41.320068",
+  "rating" : "1,8",
+  "reviews" : "4 оценки",
+  "title" : "Успех",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "проспект Ленина, 65, 3 этаж, Ковров",
+  "directions" : [ "Школа танцев" ],
+  "lat" : "56.350814",
+  "link" : "https://zoon.ru/vladimir/trainings/detskaya_shkola_baleta_lil_ballerine/",
+  "lon" : "41.309705",
+  "rating" : "2,5",
+  "reviews" : "2 оценки",
+  "title" : "Lil ballerine",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Либерецкая улица, 5а, Ковров",
+  "directions" : [ "Тренинги личностного роста", "Психологические тренинги" ],
+  "lat" : "56",
+  "link" : "https://zoon.ru/vladimir/trainings/kabinet_psihologa/",
+  "lon" : "41",
+  "rating" : "5,0",
+  "reviews" : "1 оценка",
+  "title" : "Кабинет психолога",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Шмидта, 11 ст1, Ковров",
+  "directions" : [ ],
+  "lat" : "56",
+  "link" : "https://zoon.ru/vladimir/trainings/shkola_buduschih_mam_azbuka_mamy/",
+  "lon" : "41",
+  "rating" : "5,0",
+  "reviews" : "1 оценка",
+  "title" : "Азбука мамы",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Грибоедова, 48, Ковров",
+  "directions" : [ "Кулинарные курсы" ],
+  "lat" : "56",
+  "link" : "https://zoon.ru/vladimir/trainings/konditerskaya_studiya/",
+  "lon" : "41",
+  "rating" : "5,0",
+  "reviews" : "1 оценка",
+  "title" : "Кондитерская студия",
+  "workTime" : "Закрыто до завтра"
+} ]

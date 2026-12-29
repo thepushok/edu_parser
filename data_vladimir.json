@@ -1,0 +1,301 @@
+[ {
+  "address" : "улица Чехова, 5, 2 этаж, Владимир",
+  "directions" : [ "Подготовка к ОГЭ", "Подготовка к ЕГЭ", "Курсы программирования" ],
+  "lat" : "56.134181",
+  "link" : "https://zoon.ru/vladimir/trainings/shkola_matematiki_i_programmirovaniya_dlya_detej_matritsa/",
+  "lon" : "40.415423",
+  "rating" : "5,0",
+  "reviews" : "3 отзыва",
+  "title" : "Матрица",
+  "workTime" : "Круглосуточно"
+}, {
+  "address" : "улица Студёная Гора, 36, 362 офис; 4 этаж, Владимир",
+  "directions" : [ "Курсы шугаринга", "Курсы по дизайну ногтей", "Курсы наращивания ногтей" ],
+  "lat" : "56",
+  "link" : "https://zoon.ru/vladimir/trainings/uchebnyj_tsentr_novyj_stil/",
+  "lon" : "40",
+  "rating" : "4,0",
+  "reviews" : "6 отзывов",
+  "title" : "Новый Стиль",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Свердлова, 1, 2 этаж, Александров",
+  "directions" : [ "Автошкола", "Обучение водителей категории В", "Обучение водителей категории A" ],
+  "lat" : "56.395895",
+  "link" : "https://zoon.ru/vladimir/trainings/avtoshkola_prestizh_v_aleksandrove/",
+  "lon" : "38.712329",
+  "rating" : "4,4",
+  "reviews" : "14 отзывов",
+  "title" : "Престиж",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Чайковского, 21А, Владимир",
+  "directions" : [ "Курсы кадрового делопроизводства", "Курсы делопроизводства", "Курсы менеджеров по продажам" ],
+  "lat" : "56.12708099998",
+  "link" : "https://zoon.ru/vladimir/trainings/uchebnyj_tsentr_emmenedzhment_na_ulitse_chajkovskogo/",
+  "lon" : "40.360345",
+  "rating" : "4,6",
+  "reviews" : "5 оценок",
+  "title" : "ЭмМенеджмент",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Северная улица, 2а, 210-211 офис; 2 этаж, Владимир",
+  "directions" : [ "Секция боевых искусств", "Школа борьбы", "Школа гимнастики" ],
+  "lat" : "56.150963",
+  "link" : "https://zoon.ru/vladimir/trainings/sportivnyj_tsentr_olimpiets/",
+  "lon" : "40.431718",
+  "rating" : "4,0",
+  "reviews" : "3 отзыва",
+  "title" : "Олимпиец",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Офицерская улица, 11А, 3 офис, Владимир",
+  "directions" : [ "Курсы дизайнеров", "Подготовка к ОГЭ", "Подготовка к ЕГЭ" ],
+  "lat" : "56.118942",
+  "link" : "https://zoon.ru/vladimir/trainings/obrazovatelnyj_tsentr_yunium_na_ofitserskoj_ulitse_11a/",
+  "lon" : "40.379218",
+  "rating" : "3,4",
+  "reviews" : "19 оценок",
+  "title" : "Юниум",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Институтский городок, 20, Владимир",
+  "directions" : [ "Школа хореографии", "Школа современных танцев", "Школа бальных танцев" ],
+  "lat" : "56.1084",
+  "link" : "https://zoon.ru/vladimir/trainings/shkola_tantsev_balans_v_leninskom_rajone/",
+  "lon" : "40.280905",
+  "rating" : "4,2",
+  "reviews" : "6 оценок",
+  "title" : "Баланс",
+  "workTime" : "Закрыто до среды"
+}, {
+  "address" : "улица Мира, 23, Владимир",
+  "directions" : [ "Подготовка к ОГЭ", "Подготовка к ЕГЭ", "Курсы английского языка для детей" ],
+  "lat" : "56.139236",
+  "link" : "https://zoon.ru/vladimir/trainings/klub_inostrannyh_yazykov_welcome/",
+  "lon" : "40.401107",
+  "rating" : "4,2",
+  "reviews" : "1 отзыв",
+  "title" : "Welcome",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Московская улица, 101, 332 офис; 3 этаж, Муром",
+  "directions" : [ "Курсы дизайна интерьера", "Курсы дизайнеров", "Курсы 3D печати" ],
+  "lat" : "55.57514995",
+  "link" : "https://zoon.ru/vladimir/trainings/akademiya_top_v_murome/",
+  "lon" : "42.017502116422",
+  "rating" : "4,7",
+  "reviews" : "9 отзывов",
+  "title" : "Топ",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Соколова-Соколёнка, 7Б, Владимир",
+  "directions" : [ "Школа хореографии", "Школа современных танцев", "Школа бальных танцев" ],
+  "lat" : "56.16221299998",
+  "link" : "https://zoon.ru/vladimir/trainings/sportivno-tantsevalnyj_klub_balans_vo_frunzenskom_rajone-0e98/",
+  "lon" : "40.452746",
+  "rating" : "4,5",
+  "reviews" : "8 оценок",
+  "title" : "Баланс",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Большая Нижегородская, 34Б, 115 офис; 1 этаж, Владимир",
+  "directions" : [ "Курсы мастеров салонов красоты", "Курсы маникюра" ],
+  "lat" : "56.136132",
+  "link" : "https://zoon.ru/vladimir/trainings/shkola_nogtevogo_dizajna_predstavitelstvo_v_g_vladimire/",
+  "lon" : "40.430274",
+  "rating" : "4,4",
+  "reviews" : "1 отзыв",
+  "title" : "Школа ногтевого дизайна представительство в г. Владимире",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Ильича, 12, 1 этаж, Владимир",
+  "directions" : [ "Подготовка к TOEFL", "Подготовка к ОГЭ", "Подготовка к ЕГЭ" ],
+  "lat" : "56",
+  "link" : "https://zoon.ru/vladimir/trainings/obrazovatelnyj_tsentr_intach_na_ulitse_ilicha_12/",
+  "lon" : "40",
+  "rating" : "4,0",
+  "reviews" : "15 оценок",
+  "title" : "Интач",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "проспект Ленина, 38, 1 этаж, Владимир",
+  "directions" : [ "Мотошкола", "Автошкола", "Обучение водителей категории В" ],
+  "lat" : "56",
+  "link" : "https://zoon.ru/vladimir/trainings/avtoshkola_svetofor_na_prospekte_lenina/",
+  "lon" : "40",
+  "rating" : "4,5",
+  "reviews" : "11 оценок",
+  "title" : "Светофор",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Дворянская улица, 10а, цокольный этаж, Владимир",
+  "directions" : [ "Школа искусств" ],
+  "lat" : "56",
+  "link" : "https://zoon.ru/vladimir/trainings/tantsevalnaya_akademiya_lavidanza/",
+  "lon" : "40",
+  "rating" : "2,9",
+  "reviews" : "3 отзыва",
+  "title" : "LaViDanza",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Верхняя Дуброва, 32Б, Владимир",
+  "directions" : [ "Школа хореографии", "Школа современных танцев", "Школа бальных танцев" ],
+  "lat" : "56.107156999987",
+  "link" : "https://zoon.ru/vladimir/trainings/sportivno-tantsevalnyj_klub_balans_v_leninskom_rajone-23ce/",
+  "lon" : "40.34152",
+  "rating" : "4,7",
+  "reviews" : "6 оценок",
+  "title" : "Баланс",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Северная улица, 2а, 107 офис; 1 этаж, Владимир",
+  "directions" : [ "Курсы игры на фортепиано", "Курсы вокала", "Музыкальные курсы" ],
+  "lat" : "56",
+  "link" : "https://zoon.ru/vladimir/trainings/studiya_vokala_zvuchi/",
+  "lon" : "40",
+  "rating" : "4,2",
+  "reviews" : "2 отзыва",
+  "title" : "Звучи",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Девическая улица, 15Б, 3 этаж, Владимир",
+  "directions" : [ "Секция боевых искусств", "Школа карате", "Тренинги личностного роста" ],
+  "lat" : "56.130281999987",
+  "link" : "https://zoon.ru/vladimir/trainings/tsentr_jogi_i_psihologicheskoj_pomoschi_tselyj_mir_na_devicheskoj_ulitse/",
+  "lon" : "40.398613",
+  "rating" : "4,0",
+  "reviews" : "10 оценок",
+  "title" : "Центр йоги и психологической помощи Целый Мир",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Большая Нижегородская улица, 91 к2, 2 этаж, Владимир",
+  "directions" : [ "Школа гимнастики", "Стретчинг", "Школа танцев" ],
+  "lat" : "56.149397",
+  "link" : "https://zoon.ru/vladimir/trainings/studiya_vozdushnoj_gimnastiki_densap/",
+  "lon" : "40.447592",
+  "rating" : "4,2",
+  "reviews" : "17 оценок",
+  "title" : "ДэнсАп",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Полины Осипенко, 3а, 1 этаж, Владимир",
+  "directions" : [ "Школа айкидо", "Секция боевых искусств", "Школа борьбы" ],
+  "lat" : "56.140873",
+  "link" : "https://zoon.ru/vladimir/trainings/federatsiya_ajkido_vladimirskaya_oblastnaya_sportivnaya_obschestvennaya_organizatsiya_na_ulitse_poliny_osipenko/",
+  "lon" : "40.418985",
+  "rating" : "4,1",
+  "reviews" : "21 оценка",
+  "title" : "Федерация Айкидо Владимирская областная спортивная общественная организация",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Московское шоссе, 5а/7, Владимир",
+  "directions" : [ "Лыжная школа", "Спортивная школа" ],
+  "lat" : "56",
+  "link" : "https://zoon.ru/vladimir/trainings/konferents-zal_russkaya_derevnya/",
+  "lon" : "40",
+  "rating" : "4,2",
+  "reviews" : "6 оценок",
+  "title" : "Русская деревня",
+  "workTime" : "Круглосуточно"
+}, {
+  "address" : "улица Мусоргского, 1А, 4 этаж, Владимир",
+  "directions" : [ "Курсы бизнес-профессий", "Тренинги личностного роста", "Психологические тренинги" ],
+  "lat" : "56.120603",
+  "link" : "https://zoon.ru/vladimir/trainings/konsultatsionnyj_tsentr_global_fots_na_ulitse_musorgskogo/",
+  "lon" : "40.366228",
+  "rating" : "4,3",
+  "reviews" : "2 отзыва",
+  "title" : "Глобал Фотс",
+  "workTime" : null
+}, {
+  "address" : "Электроприборовский проезд, 2а, 1 этаж, Владимир",
+  "directions" : [ "Подготовка к ОГЭ", "Подготовка к ЕГЭ", "Тренинги личностного роста" ],
+  "lat" : "56",
+  "link" : "https://zoon.ru/vladimir/trainings/obrazovatelnyj_tsentr_otlichnik/",
+  "lon" : "40",
+  "rating" : "4,3",
+  "reviews" : "1 отзыв",
+  "title" : "Отличник",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "3-я Кольцевая улица, 12, 1 этаж, Владимир",
+  "directions" : [ "Школа тайского бокса", "Секция боевых искусств", "Школа борьбы" ],
+  "lat" : "56.1084",
+  "link" : "https://zoon.ru/vladimir/trainings/shkola_boevyh_iskusstv_gladiator_na_3-ej_koltsevoj_ulitse_12/",
+  "lon" : "40.3593",
+  "rating" : "4,0",
+  "reviews" : "1 отзыв",
+  "title" : "Школа боевых искусств Гладиатор",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Большая Нижегородская улица, 27а, 1 этаж; рядом с Аргументами и фактами, Владимир",
+  "directions" : [ "Школа футбола", "Школа мини-футбола", "Спортивная школа" ],
+  "lat" : "56.136285",
+  "link" : "https://zoon.ru/vladimir/trainings/futbolnyj_klub_tehnar_na_bolshoj_nizhegorodskoj_ulitse/",
+  "lon" : "40.425587",
+  "rating" : "4,5",
+  "reviews" : "1 отзыв",
+  "title" : "Технарь",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Дворянская улица, 27а к5, 2 этаж, Владимир",
+  "directions" : [ "Балетная школа", "Школа современных танцев", "Стретчинг" ],
+  "lat" : "56",
+  "link" : "https://zoon.ru/vladimir/trainings/studiya_tantsev_ne_angely/",
+  "lon" : "40",
+  "rating" : "4,1",
+  "reviews" : "14 оценок",
+  "title" : "Не Ангелы",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Мира, 15в, 2 этаж, Владимир",
+  "directions" : [ "Школа хореографии", "Балетная школа" ],
+  "lat" : "56.138134038069",
+  "link" : "https://zoon.ru/vladimir/trainings/tantsevalno-sportivnyj_klub_vivat_step_na_ulitse_mira_15v/",
+  "lon" : "40.3848230606",
+  "rating" : "5,0",
+  "reviews" : "1 отзыв",
+  "title" : "Vivat Step",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Сперанского, 1, 1 этаж, Владимир",
+  "directions" : [ "Подготовка к TOEFL", "Подготовка к ОГЭ", "Подготовка к ЕГЭ" ],
+  "lat" : "56",
+  "link" : "https://zoon.ru/vladimir/trainings/obrazovatelnyj_tsentr_intach_na_ulitse_speranskogo/",
+  "lon" : "40",
+  "rating" : "4,4",
+  "reviews" : "5 оценок",
+  "title" : "ИНТАЧ",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Офицерская улица, 33, 213 офис; 2 этаж, Владимир",
+  "directions" : [ "Стретчинг", "Школа танцев", "Школа танцев для детей" ],
+  "lat" : "56.116165",
+  "link" : "https://zoon.ru/vladimir/trainings/studiya_tantsev_vitamin_c/",
+  "lon" : "40.373797",
+  "rating" : "4,9",
+  "reviews" : "1 отзыв",
+  "title" : "Vitamin C",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "Добросельская улица, 171Б, 2 этаж, Владимир",
+  "directions" : [ "Мотошкола", "Автошкола", "Обучение водителей категории В" ],
+  "lat" : "56",
+  "link" : "https://zoon.ru/vladimir/trainings/avtoshkola_svetofor_na_dobroselskoj_ulitse/",
+  "lon" : "40",
+  "rating" : "4,8",
+  "reviews" : "1 отзыв",
+  "title" : "Светофор",
+  "workTime" : "Закрыто до завтра"
+}, {
+  "address" : "улица Горького, 50, 1-11; 4-15 офис; 1 этаж, Владимир",
+  "directions" : [ "Автошкола", "Обучение водителей категории C", "Обучение водителей категории В" ],
+  "lat" : "56",
+  "link" : "https://zoon.ru/vladimir/trainings/avtoshkola_forsazh_plyus_na_ulitse_gorkogo/",
+  "lon" : "40",
+  "rating" : "3,6",
+  "reviews" : "2 отзыва",
+  "title" : "Форсаж плюс",
+  "workTime" : "Закрыто до завтра"
+} ]

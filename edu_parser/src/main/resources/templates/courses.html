@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title th:text="'Учреждения дополнительного образования ' + ${selectedCityIn}">
+        Учреждения дополнительного образования</title>
+    <link rel="stylesheet" th:href="@{/css/courses.css}">
+</head>
+<body>
+<div class="page">
+
+    <header class="page-header">
+        <h1 th:text="'Учреждения дополнительного образования ' + ${selectedCityIn}">
+            Учреждения дополнительного образования</h1>
+        <p class="subtitle">Кружки, секции и студии — с адресами, режимом работы и рейтингом.</p>
+    </header>
+
+    <form method="get" action="/courses" class="filters">
+        <div class="field">
+            <label for="city">Город</label>
+            <select id="city" name="city">
+                <option th:each="entry : ${cities}"
+                        th:value="${entry.key}"
+                        th:text="${entry.value}"
+                        th:selected="${entry.key == selectedCity}"></option>
+            </select>
+        </div>
+
+        <div class="field">
+            <label for="direction">Направление</label>
+            <select id="direction" name="direction">
+                <option value="">все</option>
+                <option th:each="d : ${allDirections}"
+                        th:value="${d}" th:text="${d}"
+                        th:selected="${d == selectedDirection}"></option>
+            </select>
+        </div>
+
+        <div class="field">
+            <label for="search">Поиск</label>
+            <input id="search" type="text" name="search" th:value="${search}"
+                   placeholder="название или адрес">
+        </div>
+
+        <div class="field">
+            <label for="sort">Сортировка</label>
+            <select id="sort" name="sort">
+                <option value="title" th:selected="${sort == 'title'}">по названию</option>
+                <option value="rating" th:selected="${sort == 'rating'}">по рейтингу</option>
+            </select>
+        </div>
+
+        <div class="field-actions">
+            <button type="submit" class="btn btn-primary">Применить</button>
+            <a th:href="@{/refresh(city=${selectedCity})}" class="btn btn-ghost">Обновить данные</a>
+        </div>
+    </form>
+
+    <p class="results-count" th:if="${totalCount != null}"
+       th:text="'Найдено учреждений: ' + ${totalCount}"></p>
+
+    <div class="grid" th:if="${courses != null and !courses.isEmpty()}">
+        <div class="card" th:each="c : ${courses}">
+
+            <div class="card-head">
+                <h3>
+                    <a th:href="${c.link}" target="_blank" th:text="${c.title}"></a>
+                </h3>
+                <div class="rating" th:if="${c.rating != null and !c.rating.isEmpty()}">
+                    <span th:text="${c.rating}"></span>
+                    <span class="reviews" th:if="${c.reviews != null}"
+                          th:text="'(' + ${c.reviews} + ')'"></span>
+                </div>
+            </div>
+
+            <div class="tags" th:if="${c.directions != null and !c.directions.isEmpty()}">
+                <span class="tag" th:each="d : ${c.directions}" th:text="${d}"></span>
+            </div>
+
+            <div class="addr" th:text="${c.address}"></div>
+
+            <div class="hours" th:if="${c.workTime != null}" th:text="${c.workTime}"></div>
+
+            <div class="links">
+                <a th:href="${c.link}" target="_blank">Подробнее</a>
+                <a th:if="${c.lon != null and !c.lon.isEmpty()}"
+                   th:href="'https://yandex.ru/maps/?pt=' + ${c.lon} + ',' + ${c.lat} + '&z=16&l=map'"
+                   target="_blank">На карте</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="pagination" th:if="${totalPages != null and totalPages > 1}">
+        <a th:if="${page > 1}"
+           th:href="@{/courses(page=${page - 1}, city=${selectedCity}, direction=${selectedDirection}, search=${search}, sort=${sort})}">← Назад</a>
+
+        <span th:text="'Страница ' + ${page} + ' из ' + ${totalPages}"></span>
+
+        <a th:if="${page < totalPages}"
+           th:href="@{/courses(page=${page + 1}, city=${selectedCity}, direction=${selectedDirection}, search=${search}, sort=${sort})}">Вперёд →</a>
+    </div>
+
+    <p class="empty" th:if="${courses != null and courses.isEmpty()}">Данные не найдены.</p>
+
+</div>
+</body>
+</html>
